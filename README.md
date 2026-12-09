@@ -5,6 +5,7 @@ I ship software that works in production and holds up under attack. Young, yes, 
 
 📍 Torino, Italy <br>
 🎓 Studying **Cybersecurity & Artificial Intelligence** at Università degli Studi di Milano<br>
+💼 Developer at **Baker Tilly Revisa**, where I built and run **QuadraJet**<br>
 🏢 Co-founder of **YNot Studio**, a Turin software house building for SMEs and startups<br>
 🔎 Builder of **QuadraJet**, a forensic analysis tool used in real financial audits<br>
 🎻 Violin for ~10 years: patience, precision and daily practice, same recipe as good code
