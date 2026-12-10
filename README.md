@@ -15,7 +15,6 @@ Software engineer in Turin, Italy. I build software, run it in production and ke
 - **[YNot Studio](https://www.ynot-studio.it)**: my web and software studio. Work includes [SteelYes](https://github.com/Otto-studio-it/Steelyes), a gate configurator with a dependency-free TypeScript domain engine, 2D/3D preview and pricing.
 - **[CoSentinel](https://github.com/rub3nino/CoSentinel)**: open-source security orchestrator in Python. It drives nine scanners over SSH and merges the results into one prioritised list of risks. Allowlist and explicit confirmation for active tests. Automated tests and CI.
 - **[Frames of Me](https://github.com/rub3nino/Frames-of-Me)**: find your event photos from a selfie. Python and InsightFace embeddings, PostgreSQL with pgvector (HNSW), job queue in Postgres. Measured about 12,700 photos per hour indexed on a laptop; the 150,000-photo target is not verified yet.
-- **[iscrizioni](https://github.com/rub3nino/iscrizioni)**: event registration in Rust. One binary, one SQLite file, tests and a secret scan in CI.
 - **[Decision Brain](https://github.com/rub3nino/decision-brain)**: rule engine with provenance, validity windows and contradiction detection. Hackathon prototype on synthetic data.
 - **[Nonnina](https://github.com/nonnina-eu/nonnina)**: voice companion for older people living alone, built at the Cursor x Sandbox hackathon in Stuttgart (2026).
 
